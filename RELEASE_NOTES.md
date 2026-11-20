@@ -1,5 +1,15 @@
 # Release Notes · 发行说明
 
+## 261121.0
+
+### Dim Screen Now stays dim
+
+- Fixed an issue where clicking Dim Screen Now could make the screen briefly go dark and then brighten again.
+
+### 立即调暗后保持暗屏
+
+- 修复了点击“立即调暗屏幕”后，屏幕暗一下又马上亮起的问题。
+
 ## 261028.0
 
 ### Keep your screen bright during media playback

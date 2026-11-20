@@ -3,6 +3,24 @@
     <channel>
         <title>Doze</title>
         <item>
+            <title>261121.0</title>
+            <pubDate>Sat, 21 Nov 2026 00:34:38 +0800</pubDate>
+            <link>https://github.com/cxa/doze</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/cxa/doze/blob/main/RELEASE_NOTES.md</sparkle:fullReleaseNotesLink>
+            <sparkle:version>2611.21.0</sparkle:version>
+            <sparkle:shortVersionString>261121.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Dim Screen Now stays dim
+
+- Fixed an issue where clicking Dim Screen Now could make the screen briefly go dark and then brighten again.
+
+### 立即调暗后保持暗屏
+
+- 修复了点击“立即调暗屏幕”后，屏幕暗一下又马上亮起的问题。
+]]></description>
+            <enclosure url="https://github.com/cxa/doze/releases/download/v261121.0/Doze-261121.0.dmg" length="5662311" type="application/octet-stream" sparkle:edSignature="A5WqN8lOzzK3G/Zqam4GC2dnG9PX/e9AXFMMOrQQshbOpl6ZzH5UiKUYmqkwDGGHBqQDV7JCgxwHp2yfSiwmCA=="/>
+        </item>
+        <item>
             <title>261028.0</title>
             <pubDate>Wed, 28 Oct 2026 15:40:44 +0800</pubDate>
             <link>https://github.com/cxa/doze</link>

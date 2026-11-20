@@ -30,11 +30,11 @@ Nécessite macOS 13 ou une version ultérieure. Petit Repos prend en charge les 
 
 ## Télécharger
 
-Dernière version: `Doze-261028.0.dmg` · [Notes de version](RELEASE_NOTES.md)
+Dernière version: `Doze-261121.0.dmg` · [Notes de version](RELEASE_NOTES.md)
 
-[Télécharger Doze-261028.0.dmg](https://github.com/cxa/doze/releases/download/v261028.0/Doze-261028.0.dmg)
+[Télécharger Doze-261121.0.dmg](https://github.com/cxa/doze/releases/download/v261121.0/Doze-261121.0.dmg)
 
-SHA-256: `b64e901ba1a677679318c78f96baae9626746e7727c3336867409ea195d2f920`
+SHA-256: `2bde48c3a62fb8362f83ba94b3b3f305a00e4d461c81aa13eb70467413411bcd`
 
 Ouvrez le fichier téléchargé, glissez Doze.app dans Applications, puis ouvrez l’app.
 
