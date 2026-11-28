@@ -1,5 +1,17 @@
 # Release Notes · 发行说明
 
+## 261128.0
+
+### Settings carry over when you update
+
+- Doze keeps your previous dimming and Keep Computer Awake settings when you first open this version.
+- If Doze no longer opens at login, turn that option back on in Doze.
+
+### 更新时保留设置
+
+- 更新后首次打开，眯会儿会保留之前的调暗和保持电脑唤醒设置。
+- 如果眯会儿在登录后没有自动打开，请在眯会儿里重新开启该选项。
+
 ## 261121.0
 
 ### Dim Screen Now stays dim

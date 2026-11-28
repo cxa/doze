@@ -30,11 +30,11 @@ macOS 13 या नया संस्करण चाहिए। झपकी 
 
 ## डाउनलोड करें
 
-नवीनतम संस्करण: `Doze-261121.0.dmg` · [रिलीज़ नोट्स](RELEASE_NOTES.md)
+नवीनतम संस्करण: `Doze-261128.0.dmg` · [रिलीज़ नोट्स](RELEASE_NOTES.md)
 
-[डाउनलोड करें Doze-261121.0.dmg](https://github.com/cxa/doze/releases/download/v261121.0/Doze-261121.0.dmg)
+[डाउनलोड करें Doze-261128.0.dmg](https://github.com/cxa/doze/releases/download/v261128.0/Doze-261128.0.dmg)
 
-SHA-256: `2bde48c3a62fb8362f83ba94b3b3f305a00e4d461c81aa13eb70467413411bcd`
+SHA-256: `901cd67e7984bdc66ee11218f1c0c0364a12a473b0e1d55e18b42dbf2af8d38b`
 
 डाउनलोड की गई फ़ाइल खोलें, Doze.app को Applications में खींचें और ऐप खोलें।
 

@@ -3,6 +3,26 @@
     <channel>
         <title>Doze</title>
         <item>
+            <title>261128.0</title>
+            <pubDate>Sat, 28 Nov 2026 15:03:05 +0800</pubDate>
+            <link>https://github.com/cxa/doze</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/cxa/doze/blob/main/RELEASE_NOTES.md</sparkle:fullReleaseNotesLink>
+            <sparkle:version>2611.28.0</sparkle:version>
+            <sparkle:shortVersionString>261128.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Settings carry over when you update
+
+- Doze keeps your previous dimming and Keep Computer Awake settings when you first open this version.
+- If Doze no longer opens at login, turn that option back on in Doze.
+
+### 更新时保留设置
+
+- 更新后首次打开，眯会儿会保留之前的调暗和保持电脑唤醒设置。
+- 如果眯会儿在登录后没有自动打开，请在眯会儿里重新开启该选项。
+]]></description>
+            <enclosure url="https://github.com/cxa/doze/releases/download/v261128.0/Doze-261128.0.dmg" length="5668627" type="application/octet-stream" sparkle:edSignature="zmgg5MQXttLpwvrkEdzrsS1UcWVSy+cVrrtL+2hdpiMsYlBF6jg7Z5rOLe9prDfoGyBOvVugg1edM2o9i3u/BQ=="/>
+        </item>
+        <item>
             <title>261121.0</title>
             <pubDate>Sat, 21 Nov 2026 00:34:38 +0800</pubDate>
             <link>https://github.com/cxa/doze</link>
@@ -83,32 +103,6 @@
 - 同步更新全部 12 种语言的说明与排版。
 ]]></description>
             <enclosure url="https://github.com/cxa/doze/releases/download/v261021.0/Doze-261021.0.dmg" length="5627815" type="application/octet-stream" sparkle:edSignature="d30ScDPijEllgEaphkBW5YosDIWzktofG3TE0qFj79f9xa6Ox3mkdWbsqQ5TExa4JwcH6NNyEjSzW2VpILYhDQ=="/>
-        </item>
-        <item>
-            <title>261019.0</title>
-            <pubDate>Tue, 20 Oct 2026 23:18:59 +0800</pubDate>
-            <link>https://github.com/cxa/doze</link>
-            <sparkle:fullReleaseNotesLink>https://github.com/cxa/doze/blob/main/RELEASE_NOTES.md</sparkle:fullReleaseNotesLink>
-            <sparkle:version>2610.19.0</sparkle:version>
-            <sparkle:shortVersionString>261019.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[### First release
-
-- Automatically check for and download updates for direct installations.
-- Dim the screen when you step away, then restore brightness with a mouse movement or keypress.
-- Remember your choice to keep the computer awake, and restore it when Doze opens. This also prevents automatic sleep during downloads and exports.
-- Enjoy day and night artwork, Liquid Glass buttons, a clearer app icon and more room for the landscape.
-- Choose from 12 languages. Activity information stays on your Mac.
-
-### 首次发布
-
-- 直接下载版现在会自动检查并下载更新。
-- 离开电脑后自动调暗屏幕，回来动动鼠标或按键就恢复亮度。
-- 记住你保持电脑唤醒的选择，并在 Doze 打开时恢复；下载和导出期间也不会因自动睡眠而中断。
-- 提供柔和的昼夜外观、液态玻璃按钮、更清晰的应用图标，以及更舒展的树林背景。
-- 支持 12 种语言，活动信息只留在本机。
-]]></description>
-            <enclosure url="https://github.com/cxa/doze/releases/download/v261019.0/Doze-261019.0.dmg" length="5626043" type="application/octet-stream" sparkle:edSignature="fIUCqS5B/F9ILagdPAJuDDjbtqeD4HC1FKthG1TEGBRP3k8IlKm71Wqj03Lh2VwT1DdYO6VQuPDarzKejkIrCw=="/>
         </item>
     </channel>
 </rss>

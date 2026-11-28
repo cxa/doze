@@ -30,11 +30,11 @@ macOS 13 이상이 필요합니다. 내장 디스플레이와 Studio Display처�
 
 ## 다운로드
 
-최신 버전: `Doze-261121.0.dmg` · [릴리스 노트](RELEASE_NOTES.md)
+최신 버전: `Doze-261128.0.dmg` · [릴리스 노트](RELEASE_NOTES.md)
 
-[다운로드 Doze-261121.0.dmg](https://github.com/cxa/doze/releases/download/v261121.0/Doze-261121.0.dmg)
+[다운로드 Doze-261128.0.dmg](https://github.com/cxa/doze/releases/download/v261128.0/Doze-261128.0.dmg)
 
-SHA-256: `2bde48c3a62fb8362f83ba94b3b3f305a00e4d461c81aa13eb70467413411bcd`
+SHA-256: `901cd67e7984bdc66ee11218f1c0c0364a12a473b0e1d55e18b42dbf2af8d38b`
 
 다운로드한 파일을 열고 Doze.app을 응용 프로그램 폴더로 드래그한 뒤 앱을 여세요.
 
