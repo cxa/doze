@@ -30,11 +30,11 @@ Requer macOS 13 ou posterior. O Cochilo funciona com telas integradas e telas co
 
 ## Baixar
 
-Versão mais recente: `Doze-261128.0.dmg` · [Notas da versão](RELEASE_NOTES.md)
+Versão mais recente: `Doze-261211.0.dmg` · [Notas da versão](RELEASE_NOTES.md)
 
-[Baixar Doze-261128.0.dmg](https://github.com/cxa/doze/releases/download/v261128.0/Doze-261128.0.dmg)
+[Baixar Doze-261211.0.dmg](https://github.com/cxa/doze/releases/download/v261211.0/Doze-261211.0.dmg)
 
-SHA-256: `901cd67e7984bdc66ee11218f1c0c0364a12a473b0e1d55e18b42dbf2af8d38b`
+SHA-256: `4aa40ac4b99853d2873a3c5bcfdb8a8a7ce1f8c32c1bbc46c635fff00e1bcffd`
 
 Abra o arquivo baixado, arraste Doze.app para Aplicativos e abra o app.
 

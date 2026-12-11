@@ -30,11 +30,11 @@
 
 ## 下載
 
-最新版本：`Doze-261128.0.dmg` · [發行說明](RELEASE_NOTES.md)
+最新版本：`Doze-261211.0.dmg` · [發行說明](RELEASE_NOTES.md)
 
-[下載 Doze-261128.0.dmg](https://github.com/cxa/doze/releases/download/v261128.0/Doze-261128.0.dmg)
+[下載 Doze-261211.0.dmg](https://github.com/cxa/doze/releases/download/v261211.0/Doze-261211.0.dmg)
 
-SHA-256: `901cd67e7984bdc66ee11218f1c0c0364a12a473b0e1d55e18b42dbf2af8d38b`
+SHA-256: `4aa40ac4b99853d2873a3c5bcfdb8a8a7ce1f8c32c1bbc46c635fff00e1bcffd`
 
 開啟安裝套件，將 Doze.app 拖入「應用程式」，再開啟它。
 

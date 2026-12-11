@@ -1,5 +1,17 @@
 # Release Notes · 发行说明
 
+## 261211.0
+
+### Auto dimming resumes after playback
+
+- The dimming timer starts again when you pause or stop VLC or QuickTime Player, even if the player keeps its audio connection open.
+- QuickTime Player videos without an audio track can keep the screen bright while playing. Audio-only files in QuickTime Player follow your usual dimming timer.
+
+### 暂停或停止播放后恢复自动调暗
+
+- 在 VLC 或 QuickTime Player 里暂停或停止播放后，眯会儿会重新开始调暗倒计时，即使播放器仍占着音频输出。
+- QuickTime Player 播放无音轨视频时也能保持屏幕亮着。只播放音频时，屏幕会按你的设置调暗。
+
 ## 261128.0
 
 ### Settings carry over when you update

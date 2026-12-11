@@ -30,11 +30,11 @@ Erfordert macOS 13 oder neuer. Schlummer unterstützt integrierte Displays und D
 
 ## Herunterladen
 
-Aktuelle Version: `Doze-261128.0.dmg` · [Versionshinweise](RELEASE_NOTES.md)
+Aktuelle Version: `Doze-261211.0.dmg` · [Versionshinweise](RELEASE_NOTES.md)
 
-[Herunterladen Doze-261128.0.dmg](https://github.com/cxa/doze/releases/download/v261128.0/Doze-261128.0.dmg)
+[Herunterladen Doze-261211.0.dmg](https://github.com/cxa/doze/releases/download/v261211.0/Doze-261211.0.dmg)
 
-SHA-256: `901cd67e7984bdc66ee11218f1c0c0364a12a473b0e1d55e18b42dbf2af8d38b`
+SHA-256: `4aa40ac4b99853d2873a3c5bcfdb8a8a7ce1f8c32c1bbc46c635fff00e1bcffd`
 
 Öffne die heruntergeladene Datei, ziehe Doze.app in „Programme“ und öffne die App.
 
