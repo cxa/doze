@@ -20,9 +20,11 @@ When you return, move the mouse, use the trackpad or press a key. Doze restores 
 
 ## Media playback
 
-On macOS 14.2 or later, Doze pauses automatic dimming while supported players or browsers use audio. After audio output stops, the full waiting time starts again. You can still dim the screen manually. A circular play marker in the menu bar and a status card below the settings show when dimming is paused.
+On macOS 14.2 or later, Doze pauses automatic dimming during detected media playback. When playback pauses or ends, the full waiting time starts again. You can still dim the screen manually. A circular play marker in the menu bar and a status card below the settings show when dimming is paused.
 
-This covers VLC, QuickTime Player, IINA, mpv, Infuse and Apple TV, plus Chrome, Edge, Firefox, Brave, Arc, Opera, Vivaldi and Zen. Videos without audio may not be detected. Some apps keep their audio connection after pausing, so you may need to close the media or its browser tab before timing resumes. Safari, Apple Music and Spotify do not pause automatic dimming in this version.
+VLC and QuickTime Player can keep the screen bright during videos without an audio track. Audio-only files in QuickTime Player follow your usual dimming timer.
+
+Doze checks audio output in IINA, mpv, Infuse, Apple TV, Chrome, Edge, Firefox, Brave, Arc, Opera, Vivaldi and Zen. Videos without audio may not be detected. Some apps keep their audio connection after pausing, so you may need to close the media or its browser tab before timing resumes. Safari, Apple Music and Spotify do not pause automatic dimming.
 
 ## Display support
 

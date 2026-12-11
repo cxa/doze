@@ -20,9 +20,11 @@ L’économiseur d’écran et la veille de l’écran peuvent interrompre l’I
 
 ## Lecture multimédia
 
-Sous macOS 14.2 ou version ultérieure, Petit Repos suspend l’assombrissement automatique lorsqu’un lecteur ou navigateur compatible utilise l’audio. Quand la sortie audio s’arrête, le délai repart de zéro. Vous pouvez toujours assombrir l’écran manuellement. Un symbole de lecture circulaire dans la barre des menus et un encart sous les réglages indiquent la pause.
+Sous macOS 14.2 ou version ultérieure, Petit Repos suspend l’assombrissement automatique lorsqu’il détecte la lecture d’un média. Le délai repart de zéro lorsque la lecture s’arrête ou est mise en pause. Vous pouvez toujours assombrir l’écran manuellement. Un symbole de lecture circulaire dans la barre des menus et un encart sous les réglages indiquent la pause.
 
-Cela couvre VLC, QuickTime Player, IINA, mpv, Infuse et Apple TV, ainsi que Chrome, Edge, Firefox, Brave, Arc, Opera, Vivaldi et Zen. Les vidéos sans audio peuvent ne pas être détectées. Certaines apps gardent leur connexion audio après une pause : il peut être nécessaire de fermer le média ou son onglet pour relancer le délai. Safari, Apple Music et Spotify ne suspendent pas l’assombrissement automatique dans cette version.
+VLC et QuickTime Player peuvent garder l’écran lumineux pendant la lecture de vidéos sans piste audio. Les fichiers audio lus dans QuickTime Player suivent le délai habituel.
+
+Petit Repos surveille la sortie audio d’IINA, mpv, Infuse, Apple TV, Chrome, Edge, Firefox, Brave, Arc, Opera, Vivaldi et Zen. Les vidéos sans audio peuvent ne pas être détectées. Certaines apps gardent leur connexion audio après une pause : il peut être nécessaire de fermer le média ou son onglet pour relancer le délai. Safari, Apple Music et Spotify ne suspendent pas l’assombrissement automatique.
 
 ## Écrans compatibles
 

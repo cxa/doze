@@ -20,9 +20,11 @@ Ao voltar, mova o mouse, use o trackpad ou pressione uma tecla. O Cochilo restau
 
 ## Reprodução de mídia
 
-No macOS 14.2 ou posterior, o Cochilo pausa o escurecimento automático quando players ou navegadores compatíveis usam áudio. Quando a saída de áudio para, o tempo de espera recomeça por completo. Você ainda pode escurecer a tela manualmente. Um símbolo circular de reprodução na barra de menus e um cartão abaixo dos ajustes indicam a pausa.
+No macOS 14.2 ou posterior, o Cochilo pausa o escurecimento automático ao detectar a reprodução de mídia. Quando a reprodução é pausada ou termina, o tempo de espera recomeça por completo. Você ainda pode escurecer a tela manualmente. Um símbolo circular de reprodução na barra de menus e um cartão abaixo dos ajustes indicam a pausa.
 
-Inclui VLC, QuickTime Player, IINA, mpv, Infuse e Apple TV, além de Chrome, Edge, Firefox, Brave, Arc, Opera, Vivaldi e Zen. Vídeos sem áudio podem não ser detectados. Alguns apps mantêm a conexão de áudio após a pausa; talvez seja necessário fechar a mídia ou sua aba para retomar a contagem. Safari, Apple Music e Spotify não pausam o escurecimento automático nesta versão.
+VLC e QuickTime Player podem manter a tela clara durante vídeos sem faixa de áudio. Arquivos apenas de áudio no QuickTime Player seguem o tempo de espera habitual.
+
+O Cochilo verifica a saída de áudio de IINA, mpv, Infuse, Apple TV, Chrome, Edge, Firefox, Brave, Arc, Opera, Vivaldi e Zen. Vídeos sem áudio podem não ser detectados. Alguns apps mantêm a conexão de áudio após a pausa; talvez seja necessário fechar a mídia ou sua aba para retomar a contagem. Safari, Apple Music e Spotify não pausam o escurecimento automático.
 
 ## Telas compatíveis
 

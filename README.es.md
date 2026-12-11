@@ -20,9 +20,11 @@ Al volver, mueve el ratón, usa el trackpad o pulsa una tecla. Siestita restaura
 
 ## Reproducción multimedia
 
-En macOS 14.2 o posterior, Siestita pausa la atenuación automática cuando un reproductor o navegador compatible usa audio. Al detenerse la salida de audio, el tiempo de espera vuelve a empezar. Puedes seguir atenuando la pantalla manualmente. Un símbolo de reproducción circular en la barra de menús y una tarjeta bajo los ajustes indican la pausa.
+En macOS 14.2 o posterior, Siestita pausa la atenuación automática cuando detecta que se está reproduciendo contenido. Al pausar o terminar la reproducción, el tiempo de espera vuelve a empezar. Puedes seguir atenuando la pantalla manualmente. Un símbolo de reproducción circular en la barra de menús y una tarjeta bajo los ajustes indican la pausa.
 
-Incluye VLC, QuickTime Player, IINA, mpv, Infuse y Apple TV, además de Chrome, Edge, Firefox, Brave, Arc, Opera, Vivaldi y Zen. Los vídeos sin audio pueden no detectarse. Algunas aplicaciones mantienen la conexión de audio tras pausar: quizá debas cerrar el contenido o su pestaña para reiniciar la espera. Safari, Apple Music y Spotify no pausan la atenuación automática en esta versión.
+VLC y QuickTime Player pueden mantener la pantalla iluminada durante vídeos sin pista de audio. Los archivos de solo audio en QuickTime Player siguen el tiempo de espera habitual.
+
+Siestita comprueba la salida de audio de IINA, mpv, Infuse, Apple TV, Chrome, Edge, Firefox, Brave, Arc, Opera, Vivaldi y Zen. Los vídeos sin audio pueden no detectarse. Algunas aplicaciones mantienen la conexión de audio tras pausar: quizá debas cerrar el contenido o su pestaña para reiniciar la espera. Safari, Apple Music y Spotify no pausan la atenuación automática.
 
 ## Pantallas compatibles
 

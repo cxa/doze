@@ -20,9 +20,11 @@ Bewege bei deiner Rückkehr die Maus, nutze das Trackpad oder drücke eine Taste
 
 ## Medienwiedergabe
 
-Ab macOS 14.2 pausiert Schlummer das automatische Abdunkeln, wenn unterstützte Player oder Browser Audio verwenden. Sobald die Audioausgabe endet, beginnt die vollständige Wartezeit von vorn. Manuelles Abdunkeln bleibt möglich. Ein rundes Wiedergabesymbol in der Menüleiste und eine Statuskarte unter den Einstellungen zeigen die Pause an.
+Ab macOS 14.2 pausiert Schlummer das automatische Abdunkeln, wenn es eine Medienwiedergabe erkennt. Wird die Wiedergabe pausiert oder beendet, beginnt die vollständige Wartezeit von vorn. Manuelles Abdunkeln bleibt möglich. Ein rundes Wiedergabesymbol in der Menüleiste und eine Statuskarte unter den Einstellungen zeigen die Pause an.
 
-Unterstützt werden VLC, QuickTime Player, IINA, mpv, Infuse und Apple TV sowie Chrome, Edge, Firefox, Brave, Arc, Opera, Vivaldi und Zen. Videos ohne Audio werden möglicherweise nicht erkannt. Manche Apps halten ihre Audioverbindung nach dem Pausieren offen; dann muss das Medium oder der Browser-Tab geschlossen werden, damit die Wartezeit neu beginnt. Safari, Apple Music und Spotify pausieren das automatische Abdunkeln in dieser Version nicht.
+VLC und QuickTime Player können den Bildschirm auch bei Videos ohne Tonspur hell halten. Bei reinen Audiodateien in QuickTime Player gilt die übliche Wartezeit.
+
+Schlummer prüft die Audioausgabe von IINA, mpv, Infuse, Apple TV, Chrome, Edge, Firefox, Brave, Arc, Opera, Vivaldi und Zen. Videos ohne Audio werden möglicherweise nicht erkannt. Manche Apps halten ihre Audioverbindung nach dem Pausieren offen; dann muss das Medium oder der Browser-Tab geschlossen werden, damit die Wartezeit neu beginnt. Safari, Apple Music und Spotify pausieren das automatische Abdunkeln nicht.
 
 ## Unterstützte Displays
 

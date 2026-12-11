@@ -20,9 +20,11 @@
 
 ## 媒体播放
 
-在 macOS 14.2 或更新版本中，检测到受支持的播放器或浏览器使用音频时，眯会儿会暂缓自动调暗；音频输出停止后，重新等待你选好的完整时长。播放期间仍可手动调暗。菜单栏里的圆形播放标记和设置区下方的状态块会显示暂停原因。
+在 macOS 14.2 或更新版本中，眯会儿检测到媒体正在播放时会暂缓自动调暗。暂停或停止播放后，重新等待你选好的完整时长。播放期间仍可手动调暗。菜单栏里的圆形播放标记和设置区下方的状态块会显示暂停原因。
 
-覆盖 VLC、QuickTime Player、IINA、mpv、Infuse、Apple TV，以及 Chrome、Edge、Firefox、Brave、Arc、Opera、Vivaldi 和 Zen。没有音轨的视频可能无法识别；有些应用暂停后仍保持音频连接，需要关闭媒体或相关标签页才会恢复计时。本版暂不覆盖 Safari，Apple Music 和 Spotify 也不会暂停自动调暗。
+VLC 和 QuickTime Player 播放无音轨视频时也能保持屏幕亮着。QuickTime Player 只播放音频时，屏幕会按你的设置调暗。
+
+眯会儿通过音频输出判断 IINA、mpv、Infuse、Apple TV、Chrome、Edge、Firefox、Brave、Arc、Opera、Vivaldi 和 Zen 的播放状态。没有音轨的视频可能无法识别；有些应用暂停后仍保持音频连接，需要关闭媒体或相关标签页才会恢复计时。Safari、Apple Music 和 Spotify 不会暂缓自动调暗。
 
 ## 显示器支持
 
