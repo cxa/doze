@@ -32,9 +32,9 @@ Requires macOS 13 or later. Doze supports built-in displays and displays with sy
 
 ## Download
 
-Latest version: `Doze-261211.0.dmg`. See the [release notes](RELEASE_NOTES.md).
+Latest version: `Doze-261222.0.dmg`. See the [release notes](RELEASE_NOTES.md).
 
-Download [Doze-261211.0.dmg](https://github.com/cxa/doze/releases/download/v261211.0/Doze-261211.0.dmg) (SHA-256: `4aa40ac4b99853d2873a3c5bcfdb8a8a7ce1f8c32c1bbc46c635fff00e1bcffd`)
+Download [Doze-261222.0.dmg](https://github.com/cxa/doze/releases/download/v261222.0/Doze-261222.0.dmg) (SHA-256: `ca5cff481cb61b0e604d1ca4b54bc40570e89c1aeac25736df02e9855bf54322`)
 
 Open the download, drag Doze.app into Applications, then open it.
 

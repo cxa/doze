@@ -32,11 +32,11 @@ VLC и QuickTime Player могут сохранять яркость экран�
 
 ## Скачать
 
-Последняя версия: `Doze-261211.0.dmg` · [Примечания к выпуску](RELEASE_NOTES.md)
+Последняя версия: `Doze-261222.0.dmg` · [Примечания к выпуску](RELEASE_NOTES.md)
 
-[Скачать Doze-261211.0.dmg](https://github.com/cxa/doze/releases/download/v261211.0/Doze-261211.0.dmg)
+[Скачать Doze-261222.0.dmg](https://github.com/cxa/doze/releases/download/v261222.0/Doze-261222.0.dmg)
 
-SHA-256: `4aa40ac4b99853d2873a3c5bcfdb8a8a7ce1f8c32c1bbc46c635fff00e1bcffd`
+SHA-256: `ca5cff481cb61b0e604d1ca4b54bc40570e89c1aeac25736df02e9855bf54322`
 
 Откройте скачанный файл, перетащите Doze.app в папку «Программы» и откройте приложение.
 

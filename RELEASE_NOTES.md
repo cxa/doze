@@ -1,5 +1,17 @@
 # Release Notes · 发行说明
 
+## 261222.0
+
+### Keep your MacBook awake with the lid closed
+
+- Turn on **Stay Awake with Lid Closed** and approve the administrator prompt to keep downloads and other background tasks running, even on battery power.
+- This separate option also prevents manual sleep. Turn it off before putting your MacBook in a bag. Quitting Doze restores sleep, and the option stays off the next time you open Doze.
+
+### 合盖后继续运行
+
+- 在 MacBook 上开启**合盖时保持唤醒**，按提示完成管理员授权。即使用电池供电，合盖后下载等后台任务也能继续。
+- 这个选项可以单独开启，也会阻止手动睡眠。把 MacBook 放进包里前，请先关闭它。退出眯会儿会恢复睡眠，下次打开时需要重新开启。
+
 ## 261211.0
 
 ### Auto dimming resumes after playback

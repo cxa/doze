@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "doze" do
-  version "261211.0"
-  sha256 "4aa40ac4b99853d2873a3c5bcfdb8a8a7ce1f8c32c1bbc46c635fff00e1bcffd"
+  version "261222.0"
+  sha256 "ca5cff481cb61b0e604d1ca4b54bc40570e89c1aeac25736df02e9855bf54322"
 
   url "https://github.com/cxa/doze/releases/download/v#{version}/Doze-#{version}.dmg"
   name "Doze"

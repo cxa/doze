@@ -32,11 +32,11 @@ VLC 和 QuickTime Player 播放無音軌影片時也能保持螢幕亮著。Quic
 
 ## 下載
 
-最新版本：`Doze-261211.0.dmg` · [發行說明](RELEASE_NOTES.md)
+最新版本：`Doze-261222.0.dmg` · [發行說明](RELEASE_NOTES.md)
 
-[下載 Doze-261211.0.dmg](https://github.com/cxa/doze/releases/download/v261211.0/Doze-261211.0.dmg)
+[下載 Doze-261222.0.dmg](https://github.com/cxa/doze/releases/download/v261222.0/Doze-261222.0.dmg)
 
-SHA-256: `4aa40ac4b99853d2873a3c5bcfdb8a8a7ce1f8c32c1bbc46c635fff00e1bcffd`
+SHA-256: `ca5cff481cb61b0e604d1ca4b54bc40570e89c1aeac25736df02e9855bf54322`
 
 開啟安裝套件，將 Doze.app 拖入「應用程式」，再開啟它。
 

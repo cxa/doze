@@ -3,6 +3,26 @@
     <channel>
         <title>Doze</title>
         <item>
+            <title>261222.0</title>
+            <pubDate>Tue, 22 Dec 2026 17:30:41 +0800</pubDate>
+            <link>https://github.com/cxa/doze</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/cxa/doze/blob/main/RELEASE_NOTES.md</sparkle:fullReleaseNotesLink>
+            <sparkle:version>2612.22.0</sparkle:version>
+            <sparkle:shortVersionString>261222.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Keep your MacBook awake with the lid closed
+
+- Turn on **Stay Awake with Lid Closed** and approve the administrator prompt to keep downloads and other background tasks running, even on battery power.
+- This separate option also prevents manual sleep. Turn it off before putting your MacBook in a bag. Quitting Doze restores sleep, and the option stays off the next time you open Doze.
+
+### 合盖后继续运行
+
+- 在 MacBook 上开启**合盖时保持唤醒**，按提示完成管理员授权。即使用电池供电，合盖后下载等后台任务也能继续。
+- 这个选项可以单独开启，也会阻止手动睡眠。把 MacBook 放进包里前，请先关闭它。退出眯会儿会恢复睡眠，下次打开时需要重新开启。
+]]></description>
+            <enclosure url="https://github.com/cxa/doze/releases/download/v261222.0/Doze-261222.0.dmg" length="5725195" type="application/octet-stream" sparkle:edSignature="/ZQOtKeDwo8ER7mpPL6beC/ztJ6eWJXeohT0BLJoELjsV2rCKFW6E6RGbAV5Q/IKAHErQZtKV62SRiP6rXweDw=="/>
+        </item>
+        <item>
             <title>261211.0</title>
             <pubDate>Fri, 11 Dec 2026 09:07:03 +0800</pubDate>
             <link>https://github.com/cxa/doze</link>
@@ -83,26 +103,6 @@
 - 这一判断依据音频活动：没有音轨的视频可能无法识别，部分应用暂停后仍可能保持活跃。本版暂不覆盖 Safari，Apple Music 和 Spotify 也不会暂停自动调暗。较早的 macOS 版本保持原有行为。
 ]]></description>
             <enclosure url="https://github.com/cxa/doze/releases/download/v261028.0/Doze-261028.0.dmg" length="5662169" type="application/octet-stream" sparkle:edSignature="oKsgbfXM9FMjaA17dCJMo7RmHQBosKrpbUBrLgsv0uvnL6wv+Wod1m+kjz21DFRufnFrj1wFDHVGSDHU3rmYBQ=="/>
-        </item>
-        <item>
-            <title>261023.0</title>
-            <pubDate>Fri, 23 Oct 2026 16:09:06 +0800</pubDate>
-            <link>https://github.com/cxa/doze</link>
-            <sparkle:fullReleaseNotesLink>https://github.com/cxa/doze/blob/main/RELEASE_NOTES.md</sparkle:fullReleaseNotesLink>
-            <sparkle:version>2610.23.0</sparkle:version>
-            <sparkle:shortVersionString>261023.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[### Faster brightness restoration
-
-- Moving the mouse or pressing a key while the screen is dimming now stops dimming and restores the original brightness.
-- Responds faster when you return to a dimmed screen, including when using multiple displays.
-
-### 更快恢复屏幕亮度
-
-- 屏幕正在变暗时，移动鼠标或按键会停止调暗并恢复原亮度。
-- 屏幕调暗后，回来操作时恢复更快，也适用于多块显示器。
-]]></description>
-            <enclosure url="https://github.com/cxa/doze/releases/download/v261023.0/Doze-261023.0.dmg" length="5630095" type="application/octet-stream" sparkle:edSignature="RK+DX+3kDzyPpZrK0ZIdf0c6VBpzIOUpj/J+2MDrlImzrC6sNQPDsUzSrqD7AvGazGnIE4zeu8qGG16TjK4JCA=="/>
         </item>
     </channel>
 </rss>
