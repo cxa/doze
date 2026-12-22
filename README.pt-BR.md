@@ -16,7 +16,13 @@ O protetor de tela e o desligamento automático da tela podem interromper a IA e
 
 Ao voltar, mova o mouse, use o trackpad ou pressione uma tecla. O Cochilo restaura o brilho da tela. As ações simuladas das ferramentas de IA testadas não restauram o brilho. Outras ferramentas podem se comportar de forma diferente.
 
-**Manter o Mac Acordado** também impede o repouso automático para que downloads e exportações continuem. Com esta opção ativada, a tela continua escurecendo conforme os ajustes. Desative a opção ou encerre o Cochilo para restaurar os ajustes anteriores. A opção não impede o repouso ao fechar a tampa ou escolher Repouso.
+**Manter o Mac Acordado** também impede o repouso automático para que downloads e exportações continuem. Com esta opção ativada, a tela continua escurecendo conforme os ajustes. Desative a opção ou encerre o Cochilo para restaurar os ajustes anteriores.
+
+## Ativo com a Tampa Fechada
+
+No MacBook, ative **Ativo com a Tampa Fechada** e autorize a alteração como administrador para continuar os downloads. O Mac continua funcionando com a tampa fechada, mesmo usando a bateria. Desative esta opção ou saia do Cochilo para permitir o repouso novamente. A tela ainda pode ser bloqueada, impedindo a IA de usar a mesa.
+
+Também impede o repouso manual. Não guarde o Mac na bolsa.
 
 ## Reprodução de mídia
 

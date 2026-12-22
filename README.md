@@ -16,7 +16,13 @@ Screen savers and display sleep can interrupt AI as it uses apps. Doze dims the 
 
 When you return, move the mouse, use the trackpad or press a key. Doze restores the screen brightness. Simulated input from tested AI tools does not restore brightness. Other tools can behave differently.
 
-**Keep Computer Awake** also prevents automatic sleep, so downloads and exports can continue. With this on, the screen still dims as set. Turn it off or quit Doze to restore your previous settings. It does not prevent sleep when you close the lid or choose Sleep.
+**Keep Computer Awake** also prevents automatic sleep, so downloads and exports can continue. With this on, the screen still dims as set. Turn it off or quit Doze to restore your previous settings.
+
+## Stay Awake with Lid Closed
+
+To keep downloads running on a MacBook, turn on **Stay Awake with Lid Closed** and approve the administrator prompt. Your Mac keeps running with the lid closed, even on battery power. Turn this off or quit Doze to allow sleep again. The screen may still lock, so AI may lose access to the desktop.
+
+This option also prevents manual sleep. Turn it off before putting your Mac in a bag.
 
 ## Media playback
 
